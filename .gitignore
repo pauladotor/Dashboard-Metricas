@@ -1,0 +1,8 @@
+# Ignorar archivos de entorno y artefactos
+.env
+__pycache__/
+.pytest_cache/
+venv/
+*.pyc
+dist/
+build/
